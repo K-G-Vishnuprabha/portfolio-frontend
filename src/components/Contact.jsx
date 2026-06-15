@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 const API_URL = import.meta.env.VITE_API_URL || '/api';
-// const API_URL = "http://localhost:5001";
+// const API_URL = "https://portfolio-backend-z3yk.onrender.com/api";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
